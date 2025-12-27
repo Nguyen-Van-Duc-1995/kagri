@@ -1,0 +1,1 @@
+ C:\\Users\\admin\\Downloads\\kagri_app_flutter\\.dart_tool\\flutter_build\\6b1d2cda70da41023eaf370f7ac79b36\\native_assets.json: 
